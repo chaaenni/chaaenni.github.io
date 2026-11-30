@@ -1,183 +1,198 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Chaeyeon Jang — M.S. student at POSTECH researching autoregressive video diffusion models and efficient AI.">
   <title>Chaeyeon Jang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // 포인트 색상은 여기 한 곳에서만 바꾸면 사이트 전체에 반영됩니다.
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            accent: {
+              DEFAULT: '#2c4a6e', // 차분한 딥 네이비 (텍스트·포인트)
+              soft: '#e9eef4',    // 배지 배경
+              line: '#9fb3c8',    // 왼쪽 라인
+            },
+          },
+        },
+      },
+    };
+  </script>
 </head>
 
-<body class="bg-gray-50 text-gray-800">
+<body class="bg-stone-50 text-stone-800 font-sans antialiased">
 
 <!-- Navbar -->
-<nav class="flex justify-between p-6">
-  <div class="font-bold text-xl">Chaeyeon Jang</div>
-  <div class="space-x-4">
-    <a href="#about">About</a>
-    <a href="#news">News</a>
-    <a href="#publications">Publications</a>
-    <a href="#awards">Awards</a>
-    <a href="#education">Education</a>
-    <a href="#language">Language</a>
+<nav class="sticky top-0 z-10 bg-stone-50/90 backdrop-blur border-b border-stone-200">
+  <div class="max-w-5xl mx-auto flex flex-wrap justify-between items-center gap-3 px-6 md:px-10 py-4">
+    <a href="#" class="font-bold text-lg">Chaeyeon Jang</a>
+    <div class="flex flex-wrap gap-x-5 gap-y-1 text-sm text-stone-600">
+      <a href="#about" class="hover:text-accent">About</a>
+      <a href="#news" class="hover:text-accent">News</a>
+      <a href="#publications" class="hover:text-accent">Publications</a>
+      <a href="#awards" class="hover:text-accent">Awards</a>
+      <a href="#education" class="hover:text-accent">Education</a>
+      <a href="#language" class="hover:text-accent">Language</a>
+    </div>
   </div>
 </nav>
 
+<main class="max-w-5xl mx-auto px-6 md:px-10">
+
 <!-- Hero -->
-<section class="flex justify-between items-center px-20 py-10">
+<section class="flex flex-col-reverse md:flex-row justify-between items-center gap-10 py-14">
   <div>
-    <p class="text-blue-500">HELLO, I'M</p>
-    <h1 class="text-5xl font-bold">Chaeyeon Jang</h1>
+    <p class="text-accent text-sm font-semibold tracking-widest">HELLO, I'M</p>
+    <h1 class="text-4xl md:text-5xl font-bold mt-1">Chaeyeon Jang</h1>
     <p class="mt-4 text-lg">M.S. Student @ POSTECH</p>
-    <p class="mt-2 text-gray-600 mb-10">
-      Researching Autoregressive Video Diffusion Model, Efficient AI, and Image Generation Model
+    <p class="mt-2 text-stone-600 mb-8 max-w-xl">
+      Researching autoregressive video diffusion models, efficient AI, and image generation models.
     </p>
-    <div class="flex items-center">
-        <div class="relative mr-5">
-            <!-- glow layer -->
-            <div class="absolute inset-0 bg-gradient-to-r from-blue-400 to-purple-500 
-                        rounded-xl blur opacity-40"></div>
-            <!-- content -->
-            <a class="relative bg-white rounded-xl w-[50px] h-[50px] flex items-center justify-center" href="mailto:jcy2749@postech.ac.kr">
-                <img src="assets/email-svgrepo-com.svg" class="w-7"/>
-            </a>
-        </div>
-        <div class="relative mr-5">
-            <!-- glow layer -->
-            <div class="absolute inset-0 bg-gradient-to-r from-blue-400 to-purple-500 
-                        rounded-xl blur opacity-40"></div>
-            <!-- content -->
-            <a class="relative bg-white rounded-xl w-[50px] h-[50px] flex items-center justify-center" href="https://github.com/chaaenni">
-                <img src="assets/github-svgrepo-com.svg" class="w-7"/>
-            </a>
-        </div>
-        <div class="relative mr-5">
-            <!-- glow layer -->
-            <div class="absolute inset-0 bg-gradient-to-r from-blue-400 to-purple-500 
-                        rounded-xl blur opacity-40"></div>
-            <!-- content -->
-            <a class="relative bg-white rounded-xl w-[50px] h-[50px] flex items-center justify-center" href="https://www.linkedin.com/in/chaeyeon-jang-33a566276/">
-                <img src="assets/linkedin-svgrepo-com.svg" class="w-7"/>
-            </a>
-        </div>
-        <div class="relative mr-5">
-            <!-- glow layer -->
-            <div class="absolute inset-0 bg-gradient-to-r from-blue-400 to-purple-500 
-                        rounded-xl blur opacity-40"></div>
-            <!-- content -->
-            <a class="relative bg-white rounded-xl w-[50px] h-[50px] flex items-center justify-center" href="https://drive.google.com/file/d/1ImjjtG6D8ay1rIy0UuVpMTLaBPNM7NIx/view?usp=sharing">
-                <img src="assets/cv-file-interface-symbol-svgrepo-com.svg" class="w-6"/>
-            </a>
-        </div>
+    <div class="flex items-center gap-3">
+      <a href="mailto:jcy2749@postech.ac.kr" aria-label="Email" title="Email"
+         class="bg-white border border-stone-200 rounded-xl w-12 h-12 flex items-center justify-center shadow-sm hover:border-accent hover:-translate-y-0.5 transition">
+        <img src="assets/email-svgrepo-com.svg" alt="" class="w-6">
+      </a>
+      <a href="https://github.com/chaaenni" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"
+         class="bg-white border border-stone-200 rounded-xl w-12 h-12 flex items-center justify-center shadow-sm hover:border-accent hover:-translate-y-0.5 transition">
+        <img src="assets/github-svgrepo-com.svg" alt="" class="w-6">
+      </a>
+      <a href="https://www.linkedin.com/in/chaeyeon-jang-33a566276/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"
+         class="bg-white border border-stone-200 rounded-xl w-12 h-12 flex items-center justify-center shadow-sm hover:border-accent hover:-translate-y-0.5 transition">
+        <img src="assets/linkedin-svgrepo-com.svg" alt="" class="w-6">
+      </a>
+      <a href="https://drive.google.com/file/d/1ImjjtG6D8ay1rIy0UuVpMTLaBPNM7NIx/view?usp=sharing" target="_blank" rel="noopener" aria-label="CV" title="CV"
+         class="bg-white border border-stone-200 rounded-xl w-12 h-12 flex items-center justify-center shadow-sm hover:border-accent hover:-translate-y-0.5 transition">
+        <img src="assets/cv-file-interface-symbol-svgrepo-com.svg" alt="" class="w-5">
+      </a>
     </div>
   </div>
 
-  <img src="assets/profile.JPG" class="w-64 rounded-2xl shadow-lg">
+  <img src="assets/profile.JPG" alt="Photo of Chaeyeon Jang" class="w-48 md:w-64 rounded-2xl shadow-lg">
 </section>
 
 <!-- Research Interests -->
-<section id="about" class="px-20 py-10">
+<section id="about" class="py-10 scroll-mt-20">
   <h2 class="text-2xl font-bold mb-4">Research Interests</h2>
-  <div class="flex gap-3">
-    <span class="bg-gray-200 px-4 py-2 rounded-full">Autoregressive Video Diffusion Model</span>
-    <span class="bg-gray-200 px-4 py-2 rounded-full">Efficient AI</span>
-    <span class="bg-gray-200 px-4 py-2 rounded-full">LLM Agents</span>
+  <div class="flex flex-wrap gap-3">
+    <span class="bg-accent-soft text-accent px-4 py-2 rounded-full text-sm font-medium">Autoregressive Video Diffusion Models</span>
+    <span class="bg-accent-soft text-accent px-4 py-2 rounded-full text-sm font-medium">Efficient AI</span>
+    <span class="bg-accent-soft text-accent px-4 py-2 rounded-full text-sm font-medium">LLM Agents</span>
   </div>
 </section>
 
 <!-- News -->
-<section id="news" class="px-20 py-10">
+<section id="news" class="py-10 scroll-mt-20">
   <h2 class="text-2xl font-bold mb-4">News</h2>
-  <div class="bg-white p-5 rounded-xl shadow mb-3">
-    <p class="text-black-700 font-semibold">Accepted as a visiting student at <span class="text-blue-500 font-bold">Carnegie Mellon University</span></p>
-    <p class="text-sm text-gray-500 mb-2">Mar 2026</p>
-    <p>Visiting CMU from August 2026 to February 2027</p>
+  <div class="bg-white p-5 rounded-xl border border-stone-200 mb-3">
+    <p class="font-semibold">One paper accepted to <span class="text-accent font-bold">ICML 2026</span></p>
+    <p class="text-sm text-stone-500 mb-2">Apr 2026</p>
+    <p>"Speculative Coupled Decoding for Training-Free Lossless Acceleration of Autoregressive Visual Generation" has been accepted to ICML 2026.</p>
   </div>
-  <div class="bg-white p-5 rounded-xl shadow mb-3">
-    <p class="text-black-700 font-semibold">Submitted paper to <span class="text-blue-500 font-bold">ICML 2026</span></p>
-    <p class="text-sm text-gray-500 mb-2">Jan 2026</p>
-    <p>Submitted paper "Speculative Coupled Decoding for Training-Free Lossless Acceleration of Autoregressive Visual Generation" to ICML 2026</p>
+  <div class="bg-white p-5 rounded-xl border border-stone-200 mb-3">
+    <p class="font-semibold">Accepted as a visiting student at <span class="text-accent font-bold">Carnegie Mellon University</span></p>
+    <p class="text-sm text-stone-500 mb-2">Mar 2026</p>
+    <p>Visiting CMU from August 2026 to February 2027.</p>
   </div>
 </section>
 
 <!-- Publications -->
-<section id="publications" class="px-20 py-10">
+<section id="publications" class="py-10 scroll-mt-20">
   <h2 class="text-2xl font-bold mb-4">Publications</h2>
-  <div class="flex gap-6">
-    <img src="assets/mc-sjd.jpeg" class="w-[120px] h-[120px] object-cover rounded-lg"/>
-    <div class="bg-white p-5 rounded-xl shadow h-[120px] mb-3 w-[100%]">
-      <div class="bg-blue-500 rounded-full px-2 py-2 text-white text-xs text-center font-semibold w-[130px] mb-3">ICLR 2026</div>
-      <a href="https://arxiv.org/abs/2510.24211">
+  <div class="flex flex-col sm:flex-row gap-4 sm:gap-6 mb-4">
+    <img src="assets/mc-sjd.jpeg" alt="Speculative Coupled Decoding thumbnail" class="w-full sm:w-[120px] h-[160px] sm:h-[120px] object-cover rounded-lg shrink-0">
+    <div class="bg-white p-5 rounded-xl border border-stone-200 flex-1">
+      <span class="inline-block bg-accent-soft text-accent rounded-full px-3 py-1 text-xs font-semibold mb-2">ICML 2026</span>
+      <a href="https://arxiv.org/abs/2510.24211" target="_blank" rel="noopener" class="hover:text-accent hover:underline">
         <h3 class="font-semibold">Speculative Coupled Decoding for Training-Free Lossless Acceleration of Autoregressive Visual Generation</h3>
       </a>
-      <p class="text-sm text-gray-600">Junhyuk So, Hyunho Kook, <span class="underline">Chaeyeon Jang</span>, Eunhyeok Park</p>
+      <p class="text-sm text-stone-600 mt-1">Junhyuk So, Hyunho Kook, <span class="font-semibold underline">Chaeyeon Jang</span>, Eunhyeok Park</p>
     </div>
   </div>
-  <div class="flex gap-6">
-    <img src="assets/pcm.jpeg" class="w-[120px] h-[120px] object-cover rounded-lg"/>
-    <div class="bg-white p-5 rounded-xl shadow h-[120px] mb-3 w-[100%]">
-      <div class="bg-blue-500 rounded-full px-2 py-2 text-white text-xs text-center font-semibold w-[130px] mb-3">CVPR 2025</div>
-      <a href="https://arxiv.org/abs/2503.19731">
+  <div class="flex flex-col sm:flex-row gap-4 sm:gap-6 mb-4">
+    <img src="assets/pcm.jpeg" alt="PCM thumbnail" class="w-full sm:w-[120px] h-[160px] sm:h-[120px] object-cover rounded-lg shrink-0">
+    <div class="bg-white p-5 rounded-xl border border-stone-200 flex-1">
+      <span class="inline-block bg-accent-soft text-accent rounded-full px-3 py-1 text-xs font-semibold mb-2">CVPR 2025</span>
+      <a href="https://arxiv.org/abs/2503.19731" target="_blank" rel="noopener" class="hover:text-accent hover:underline">
         <h3 class="font-semibold">PCM: Picard Consistency Model for Fast Parallel Sampling of Diffusion Models</h3>
       </a>
-      <p class="text-sm text-gray-600">Junhyuk So, Jiwoong Shin, <span class="underline">Chaeyeon Jang</span>, Eunhyeok Park</p>
+      <p class="text-sm text-stone-600 mt-1">Junhyuk So, Jiwoong Shin, <span class="font-semibold underline">Chaeyeon Jang</span>, Eunhyeok Park</p>
     </div>
   </div>
 </section>
 
 <!-- Awards & Projects -->
-<section id="awards" class="px-20 py-10">
-  <h2 class="text-2xl font-bold mb-4">Awards & Projects</h2>
-  <div class="border-l-4 border-blue-500 pl-4 mb-7">
+<section id="awards" class="py-10 scroll-mt-20">
+  <h2 class="text-2xl font-bold mb-4">Awards &amp; Projects</h2>
+  <div class="border-l-2 border-accent-line pl-4 mb-7">
     <p class="font-semibold">Third Prize, 2025 Qualcomm Edge AI Developer Hackathon</p>
-    <p class="text-sm text-gray-500 mb-2">Aug 2025</p>
-    <p>Developed an NPU-optimized emergency response assistant using RAG-based, LoRA fine-tuned LLaMA-3.2-3B-Instruct model</p>
+    <p class="text-sm text-stone-500 mb-2">Aug 2025</p>
+    <p>Developed an NPU-optimized emergency response assistant powered by a LoRA-fine-tuned Llama-3.2-3B-Instruct model with retrieval-augmented generation (RAG).</p>
   </div>
-  <div class="border-l-4 border-blue-500 pl-4 mb-7">
+  <div class="border-l-2 border-accent-line pl-4 mb-7">
     <p class="font-semibold">Second Prize, 2024 Dive Hackathon</p>
-    <p class="text-sm text-gray-500 mb-2">Oct 2024</p>
-    <p>Developed a workation platform using Next.js and CSS to test personal workation types and recommend vacation destinations tailored to each type</p>
+    <p class="text-sm text-stone-500 mb-2">Oct 2024</p>
+    <p>Developed a workation platform with Next.js and CSS that identifies each user's workation type and recommends vacation destinations tailored to it.</p>
   </div>
-  <div class="border-l-4 border-blue-500 pl-4 mb-7">
+  <div class="border-l-2 border-accent-line pl-4 mb-7">
     <p class="font-semibold">Second Prize, 2024 AWS Smart City Hackathon</p>
-    <p class="text-sm text-gray-500 mb-2">Mar 2024</p>
-    <p>Developed a safety-focused personal mobility service using Google Maps API and OSRM open source to provide users optimized routes</p>
+    <p class="text-sm text-stone-500 mb-2">Mar 2024</p>
+    <p>Developed a safety-focused personal mobility service that provides users with optimized routes, using the Google Maps API and the open-source OSRM routing engine.</p>
   </div>
-  <div class="border-l-4 border-blue-500 pl-4 mb-7">
-    <p class="font-semibold">First Prize, 2023 Mini-I-Corps</p>
-    <p class="text-sm text-gray-500 mb-2">Feb 2023</p>
-    <p>Proposed an AI-based audio mixer idea and developed its business model and value proposition, incorporating customer needs identified through user interviews</p>
+  <div class="border-l-2 border-accent-line pl-4 mb-7">
+    <p class="font-semibold">First Prize, 2023 Mini I-Corps</p>
+    <p class="text-sm text-stone-500 mb-2">Feb 2023</p>
+    <p>Proposed an AI-based audio mixer and developed its business model and value proposition based on customer needs identified through user interviews.</p>
   </div>
 </section>
 
-<div class="flex gap-10 px-20">
+<div class="flex flex-col md:flex-row gap-0 md:gap-10">
   <!-- Education -->
-  <section id="education" class="w-1/2 py-10">
+  <section id="education" class="md:w-1/2 py-10 scroll-mt-20">
     <h2 class="text-2xl font-bold mb-4">Education</h2>
-    <div class="bg-white p-5 rounded-xl shadow mb-3">
-      <p class="text-blue-500 font-semibold">POSTECH</p>
-      <p class="text-sm text-gray-500 mb-3">Expected Aug 2027</p>
+    <div class="bg-white p-5 rounded-xl border border-stone-200 mb-3">
+      <p class="text-accent font-semibold">Carnegie Mellon University</p>
+      <p class="text-sm text-stone-500 mb-3">Aug 2026 – Present</p>
+      <p>Visiting M.S. Student, School of Computer Science</p>
+    </div>
+    <div class="bg-white p-5 rounded-xl border border-stone-200 mb-3">
+      <p class="text-accent font-semibold">POSTECH</p>
+      <p class="text-sm text-stone-500 mb-3">Expected Aug 2027</p>
       <p>M.S. in Computer Science and Engineering</p>
     </div>
-    <div class="bg-white p-5 rounded-xl shadow mb-3">
-      <p class="text-blue-500 font-semibold">POSTECH</p>
-      <p class="text-sm text-gray-500 mb-3">Aug 2025</p>
+    <div class="bg-white p-5 rounded-xl border border-stone-200 mb-3">
+      <p class="text-accent font-semibold">POSTECH</p>
+      <p class="text-sm text-stone-500 mb-3">Aug 2025</p>
       <p>B.S. in Computer Science and Engineering</p>
     </div>
   </section>
   <!-- Language -->
-  <section id="language" class="w-1/2 py-10">
+  <section id="language" class="md:w-1/2 py-10 scroll-mt-20">
     <h2 class="text-2xl font-bold mb-4">Language</h2>
-    <div class="bg-white p-5 rounded-xl shadow mb-3">
-      <p class="text-blue-500 font-semibold">TOEFL iBT</p>
-      <p class="text-sm text-gray-500 mb-3">Jan 2026</p>
+    <div class="bg-white p-5 rounded-xl border border-stone-200 mb-3">
+      <p class="text-accent font-semibold">TOEFL iBT</p>
+      <p class="text-sm text-stone-500 mb-3">Jan 2026</p>
       <p>105 / 120</p>
     </div>
-    <div class="bg-white p-5 rounded-xl shadow mb-3">
-      <p class="text-blue-500 font-semibold">OPIc</p>
-      <p class="text-sm text-gray-500 mb-3">Mar 2025</p>
-      <p>IH</p>
+    <div class="bg-white p-5 rounded-xl border border-stone-200 mb-3">
+      <p class="text-accent font-semibold">OPIc (English)</p>
+      <p class="text-sm text-stone-500 mb-3">Mar 2025</p>
+      <p>IH (Intermediate High)</p>
     </div>
   </section>
 </div>
+
+</main>
+
+<footer class="text-center text-sm text-stone-400 py-10">© 2026 Chaeyeon Jang</footer>
 
 </body>
 </html>
